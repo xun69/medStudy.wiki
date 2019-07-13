@@ -1,1 +1,2 @@
-Welcome to the medStudy wiki!
+这是基于gihub wiki和之前用Typora在本地编写的《产科笔记》创建的。
+希望在此基础上可以添加更多内容。
